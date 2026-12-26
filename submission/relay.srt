@@ -1,0 +1,117 @@
+1
+00:00:00,000 --> 00:00:05,000
+A rescue has 200 invitations for 1,000 supporters. Who
+should get one?
+
+2
+00:00:05,000 --> 00:00:12,000
+At this limit Relay found US$3,084 in past gifts per
+1,000 invitations. Prior gift bands found US$2,823.
+
+3
+00:00:12,000 --> 00:00:18,000
+A fictional rescue in Kuala Lumpur needs food and
+bedding. A local sponsor offers to match settled gifts.
+
+4
+00:00:18,000 --> 00:00:24,000
+Start with 1,060 examples. Exclude 42 without
+permission and 18 contacted too recently.
+
+5
+00:00:24,000 --> 00:00:30,000
+Give the model four facts about past giving. It never
+sees names, addresses or pet photos.
+
+6
+00:00:30,000 --> 00:00:36,000
+Rank by expected gift value. Set aside 40 of 200
+invitations for a draw so others have a chance.
+
+7
+00:00:36,000 --> 00:00:42,000
+Staff can check the list and withdraw consent. Try one
+invitation without sending anything.
+
+8
+00:00:42,000 --> 00:00:48,000
+The donor sees a shared care fund. The same gift
+options are available to everyone.
+
+9
+00:00:48,000 --> 00:00:54,000
+A simulated RM20 gift gets a RM20 match. The estimated
+fee is RM1.60. Nothing moves on a click.
+
+10
+00:00:54,000 --> 00:00:59,000
+RM38.40 goes to care in this simulation. There is no
+account, card or live payment.
+
+11
+00:00:59,000 --> 00:01:04,000
+One successful gift uses RM20 of the RM100 pledge. RM80
+remains.
+
+12
+00:01:04,000 --> 00:01:10,000
+A reversal restores the pledge. The rescue still bears
+the simulated processing fee.
+
+13
+00:01:10,000 --> 00:01:17,000
+We learned from 22,263 US letters with higher match
+ratios. These 11,133 one-for-one letters were held out.
+
+14
+00:01:17,000 --> 00:01:24,000
+The 9.3% edge over peak bands is donor money alone. The
+paired 95% range is +US$32 to +US$492 per 1,000
+invites.
+
+15
+00:01:24,000 --> 00:01:31,000
+Give staff exact peak amounts and their rule captures
+US$2,872. Relay still leads by 7.4% in this replay.
+
+16
+00:01:31,000 --> 00:01:37,000
+Switch to the ordinary letter. Relay also found 8.3%
+more historical gift dollars here.
+
+17
+00:01:37,000 --> 00:01:43,000
+Halve the matched invitation budget to 10% and prior
+peak wins. Relay trails by 2.1%.
+
+18
+00:01:43,000 --> 00:01:50,000
+Everyone in the study got a letter. We cannot tell who
+would have given anyway or predict Malaysian returns.
+
+19
+00:01:50,000 --> 00:01:57,000
+Rehearse a three-way trial. Compare against the simple
+rule and usual care. Count gifts through every channel.
+
+20
+00:01:57,000 --> 00:02:03,000
+These figures are fictional. RM5 more in gifts becomes
+a RM2 loss against the rule after staff time and fees.
+
+21
+00:02:03,000 --> 00:02:09,000
+Add RM5 and the result flips positive. Higher opt-outs
+still warrant review.
+
+22
+00:02:09,000 --> 00:02:16,000
+Assume three RM20 gifts and a 25% chance of
+sponsorship. Expected net is RM18 after costs. No gifts
+loses RM49.
+
+23
+00:02:16,000 --> 00:02:23,000
+The browser builds a plan in 0.4 ms on this Mac. Test
+for new money locally before scaling. No messages or
+payments sent.

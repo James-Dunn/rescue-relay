@@ -1,0 +1,38 @@
+{
+  "metric": "individual calls in ms, excluding DOM",
+  "node": "v24.23.0",
+  "arch": "arm64",
+  "os": "Darwin",
+  "cpu": "Apple M5 Max",
+  "init_ms": 0.45975,
+  "scoring": {
+    "n": 60000,
+    "warmup": 10000,
+    "p50": 0.000125,
+    "p95": 0.000167,
+    "max": 0.21325
+  },
+  "selection": {
+    "n": 1000,
+    "warmup": 100,
+    "p50": 0.30075,
+    "p95": 0.362375,
+    "max": 0.463667
+  },
+  "checksum": 440057.11531077675,
+  "assets_bytes": {
+    "core.js": 9833,
+    "index.html": 1527,
+    "mark.svg": 472,
+    "model.js": 1973,
+    "night.webp": 396202,
+    "pilot.js": 4520,
+    "style.css": 13575,
+    "trial.js": 36370,
+    "ui.js": 27121,
+    "fonts/dm-sans.woff2": 35512,
+    "fonts/fraunces.woff2": 34988,
+    "fonts/italic.woff2": 44144
+  },
+  "uncached_bytes": 606237
+}

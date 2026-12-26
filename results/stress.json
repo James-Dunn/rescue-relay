@@ -1,0 +1,61 @@
+{
+  "match": {
+    "manual_usd1000": 2786.695196062146,
+    "unguarded_peak": 2889.443059019119,
+    "peak_then_recent": 2882.917213320759,
+    "exact_peak": 2872.004817963314,
+    "exact_peak_no_draw": 2944.386478470471,
+    "small_peak_share": 0.4685170214677086,
+    "draw_delta_interval": [
+      128.42542677448364,
+      418.4074573225515
+    ],
+    "share_draws_relay_loses": 0.0,
+    "drop_biggest_contributor_delta": 218.58581046624545,
+    "peak_conditional_permutation_p": 0.001,
+    "count_best_positive": 73,
+    "count_rule_positive": 5,
+    "overlap": 0.824630790405756
+  },
+  "ordinary": {
+    "manual_usd1000": 2458.3724003699344,
+    "unguarded_peak": 2640.0732823758835,
+    "peak_then_recent": 2649.4778195294293,
+    "exact_peak": 2649.4778195294302,
+    "exact_peak_no_draw": 2660.065614285094,
+    "small_peak_share": 0.46802900461437047,
+    "draw_delta_interval": [
+      117.14863649985001,
+      326.6631705124368
+    ],
+    "share_draws_relay_loses": 0.0,
+    "drop_biggest_contributor_delta": 197.9614725457679,
+    "peak_conditional_permutation_p": 0.001,
+    "count_best_positive": 113,
+    "count_rule_positive": 7,
+    "overlap": 0.8182308179536599
+  },
+  "relay_vs_peak_offer_policy": {
+    "donor": {
+      "estimate": 21.155465292615627,
+      "ci": [
+        -28.82510391116684,
+        71.1360344963981
+      ]
+    },
+    "bonus50": {
+      "estimate": 63.434427571802,
+      "ci": [
+        34.01688715442781,
+        92.85196798917619
+      ]
+    },
+    "combined": {
+      "estimate": 84.58989286441766,
+      "ci": [
+        8.932897348111126,
+        160.24688838072422
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "recorded_utc": "2026-12-26",
+  "source": "tests/checks.html",
+  "checks": [
+    "sample",
+    "displaced gifts",
+    "cost comparison",
+    "rehearsal reset",
+    "withdrawn before scoring",
+    "restore",
+    "100 invites",
+    "low quota warning",
+    "ordinary campaign replay",
+    "matched trial",
+    "loss",
+    "control",
+    "cap sensitivity",
+    "bad gift",
+    "net amount",
+    "decline",
+    "paid",
+    "reconciled",
+    "sponsor restored",
+    "lock",
+    "withdrawal survives rehearsal",
+    "equity explanation"
+  ],
+  "audits": [
+    [
+      "plan",
+      25,
+      []
+    ],
+    [
+      "pilot",
+      23,
+      []
+    ],
+    [
+      "editor",
+      16,
+      []
+    ],
+    [
+      "queue",
+      17,
+      []
+    ],
+    [
+      "evidence",
+      26,
+      []
+    ],
+    [
+      "gift",
+      21,
+      []
+    ],
+    [
+      "review",
+      13,
+      []
+    ],
+    [
+      "receipt",
+      14,
+      []
+    ],
+    [
+      "log",
+      18,
+      []
+    ]
+  ],
+  "issues": [],
+  "ms": {
+    "scoreBatchMean": {
+      "n": 120,
+      "p50": 0.0002,
+      "p95": 0.0004,
+      "max": 0.0006
+    },
+    "plan1060": {
+      "n": 300,
+      "p50": 0.3999999,
+      "p95": 0.5,
+      "max": 0.5999999
+    },
+    "check": 325798,
+    "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+  },
+  "axe": "4.14.1",
+  "widths": [
+    320,
+    375,
+    390,
+    720,
+    768,
+    800,
+    960,
+    1024,
+    1280
+  ],
+  "status": "PASS"
+}

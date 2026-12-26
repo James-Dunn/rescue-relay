@@ -1,0 +1,6 @@
+body{display:grid;grid-template-columns:50% 50%;height:100vh;overflow:hidden}
+.art{height:100vh;width:100%;object-fit:cover;object-position:52% 56%;border-radius:0}
+section{display:flex;flex-direction:column;justify-content:center;padding:4.5vw;position:relative}
+.identity{position:absolute;top:6.5vh;left:4.5vw}.brand{font-size:3vw;justify-content:flex-start}.brand img{width:4.3vw}.eyebrow{font-size:1vw;letter-spacing:.15em;font-weight:800;margin-top:2vh}
+.credit{position:absolute;bottom:6vh;font-size:1.3vw;font-weight:700;color:#53418e}
+h1{font-size:6.3vw;line-height:1.02;margin-top:7vh}p{font-size:1.85vw;line-height:1.45;margin-top:2vh}

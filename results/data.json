@@ -1,0 +1,59 @@
+{
+  "url": "https://raw.githubusercontent.com/gsbDBI/ExperimentData/97a11199ba559f01c7b3803a1493ffa08631732e/Charitable/RawData/charitable.csv",
+  "raw_sha256": "43a8e25788875b6400e6f3cd8b287c1530f1201cae0bd5bf1b168097ed4e1948",
+  "lower_bounds": [
+    [
+      0,
+      3,
+      6,
+      9,
+      12,
+      18,
+      24,
+      36
+    ],
+    [
+      0,
+      2,
+      3,
+      5,
+      9,
+      16,
+      31
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      7,
+      11
+    ],
+    [
+      0,
+      21,
+      31,
+      41,
+      61,
+      86,
+      121,
+      201
+    ]
+  ],
+  "attributes": [
+    "months",
+    "frequency",
+    "years",
+    "peak_band",
+    "offer",
+    "gift_cents",
+    "count"
+  ],
+  "rows": 50083,
+  "histogram_rows": 5412,
+  "missing": {
+    "mrm2": 1,
+    "years": 1
+  },
+  "sha256": "ab8be0c615b8f9e55cbbee4487083f54ce7bc915309709e14f67f9984a8c3191"
+}

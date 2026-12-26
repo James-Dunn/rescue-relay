@@ -1,0 +1,12 @@
+{
+  "run": "clean local Python kernel, CPU",
+  "cells": 22,
+  "code_cells": 13,
+  "outputs_equal": [
+    "app/model.js",
+    "app/trial.js",
+    "results/evaluation.json",
+    "results/stress.json",
+    "results/economics.json"
+  ]
+}
